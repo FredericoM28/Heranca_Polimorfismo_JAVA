@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/BANK_ex_6/BANK_ex_6.iml" filepath="$PROJECT_DIR$/BANK_ex_6/BANK_ex_6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Cadastro de Animais_EX_1/Cadastro de Animais_EX_1.iml" filepath="$PROJECT_DIR$/Cadastro de Animais_EX_1/Cadastro de Animais_EX_1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exercicio 3/Exercicio 3.iml" filepath="$PROJECT_DIR$/Exercicio 3/Exercicio 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Heranca_Polimorfismo_POO.iml" filepath="$PROJECT_DIR$/Heranca_Polimorfismo_POO.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SistemaPagamentoFunc_EX_5/SistemaPagamentoFunc_EX_5.iml" filepath="$PROJECT_DIR$/SistemaPagamentoFunc_EX_5/SistemaPagamentoFunc_EX_5.iml" />
+    </modules>
+  </component>
+</project>
