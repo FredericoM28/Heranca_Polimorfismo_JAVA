@@ -76,7 +76,7 @@ public class TelaAnimal extends JFrame {
         JPanel buttonPanel = new JPanel(new FlowLayout(FlowLayout.CENTER, 15, 5));
         JButton salvarBtn = new JButton("➕ Salvar");
         JButton listarBtn = new JButton("📋 Listar Todos");
-        JButton limparBtn = new JButton("🧹 Limpar");
+        JButton limparBtn = new JButton(" Limpar");
 
         buttonPanel.add(salvarBtn);
         buttonPanel.add(listarBtn);
